@@ -40,8 +40,8 @@
 ### 📊 GitHub Analytics  
 <div align="center">
   
-![Nabila's GitHub Stats](https://github-readme-stats.vercel.app/api?username=NabilaSneha&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NabilaSneha&layout=compact&theme=radical)
+![Nabila's GitHub Stats](https://github-readme-stats.vercel.app/api?username=nabila-tasneem-sneha&show_icons=true&theme=radical)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nabila-tasneem-sneha&layout=compact&theme=radical)
 
 </div>
 
@@ -60,9 +60,9 @@
 ---
 
 <!-- Footer Wave -->
-<div align="center">
-  
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/wave.svg" alt="wave" width="100%" height="100px"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=footer"/>
+</p>
 
 ⭐️ From [Nabila Tasneem Sneha](https://github.com/nabila-tasneem-sneha)
 </div>
